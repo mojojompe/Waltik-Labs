@@ -104,12 +104,12 @@ const projects = [
 
 const testimonials = [
   {
-    quote: 'Waltik Labs didn\'t just build our product — they transformed how we think about software. Exceptional quality, exceptional team.',
+    quote: 'Waltik Labs didn\'t just build our product, they transformed how we think about software. Exceptional quality, exceptional team.',
     name: 'CEO',
     role: 'iléSure Technologies',
   },
   {
-    quote: 'The level of craft and attention to detail was unlike anything we\'ve seen. Our users noticed immediately.',
+    quote: 'The level of craft and attention to detail was unlike anything we\'ve seen. A good team to work with.',
     name: 'Dr. V.B Oyekunle',
     role: 'HOD, Computer Science Department, Lead City University',
   },
@@ -121,10 +121,10 @@ const testimonials = [
 ]
 
 const stats = [
-  { value: '50+', label: 'Projects Delivered', icon: Briefcase, bg: 'bg-white', text: 'text-black', iconColor: 'text-[#058789]', labelColor: 'text-neutral-500' },
-  { value: '30+', label: 'Clients Worldwide', icon: Users, bg: 'bg-neutral-100', text: 'text-black', iconColor: 'text-[#058789]', labelColor: 'text-neutral-500' },
+  { value: '20+', label: 'Projects Delivered', icon: Briefcase, bg: 'bg-white', text: 'text-black', iconColor: 'text-[#058789]', labelColor: 'text-neutral-500' },
+  { value: '10+', label: 'Clients Worldwide', icon: Users, bg: 'bg-neutral-100', text: 'text-black', iconColor: 'text-[#058789]', labelColor: 'text-neutral-500' },
   { value: '98%', label: 'Client Satisfaction', icon: Star, bg: 'bg-black', text: 'text-white', iconColor: 'text-[#058789]', labelColor: 'text-neutral-400' },
-  { value: '5+', label: 'Years of Excellence', icon: Rocket, bg: 'bg-[#058789]', text: 'text-white', iconColor: 'text-white/80', labelColor: 'text-white/70' },
+  { value: '3+', label: 'Years of Excellence', icon: Rocket, bg: 'bg-[#058789]', text: 'text-white', iconColor: 'text-white/80', labelColor: 'text-white/70' },
 ]
 
 /* ── Counter component ────────────────────────────────────────────── */
