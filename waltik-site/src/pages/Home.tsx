@@ -36,7 +36,7 @@ const services = [
   {
     icon: Code,
     title: 'Software Engineering',
-    description: 'We architect and build scalable, high-performance applications from the ground up — web, mobile, and APIs.',
+    description: 'We architect and build scalable, high-performance applications from the ground up, web, mobile, and APIs.',
     tags: ['React', 'Node.js', 'TypeScript', 'Python'],
     image: '/illustrations/software_eng.png',
   },
@@ -50,7 +50,7 @@ const services = [
   {
     icon: PaintBrush,
     title: 'Product Design',
-    description: 'We craft digital experiences that are as beautiful as they are intuitive — with research-driven, pixel-perfect design.',
+    description: 'We craft digital experiences that are as beautiful as they are intuitive, with research-driven, pixel-perfect design.',
     tags: ['Figma', 'UX Research', 'Design Systems', 'Prototyping'],
     image: '/illustrations/product_design.png',
   },
@@ -104,7 +104,7 @@ const projects = [
 
 const testimonials = [
   {
-    quote: 'Waltik Labs didn\'t just build our product — they transformed how we think about software. Exceptional quality, exceptional team.',
+    quote: 'Waltik Labs didn\'t just build our product, they transformed how we think about software. Exceptional quality, exceptional team.',
     name: 'CEO',
     role: 'iléSure Technologies',
   },
@@ -151,7 +151,7 @@ function StatCard({ value, label, icon: Icon, bg, text, iconColor, labelColor }:
 export default function Home() {
   return (
     <div className="bg-[#F3F4F6] min-h-screen">
-      <SEO 
+      <SEO
         title="Waltik Labs | Modern Digital Products & Solutions"
         description="We design, build, and scale modern software, AI systems, and digital products that drive growth."
         canonicalUrl="https://waltiklabs.com"
@@ -213,7 +213,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services — Bento grid with Illustrations */}
+      {/* Services, Bento grid with Illustrations */}
       <section className="relative bg-white border-t border-black/5 py-24">
         <div className="absolute inset-0 noise" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
@@ -242,7 +242,7 @@ export default function Home() {
                 <div>
                   <h3 className="font-heading font-bold text-3xl text-black mb-3">Software Engineering</h3>
                   <p className="text-sm text-neutral-500 font-body leading-relaxed mb-5 max-w-md">
-                    We architect and build scalable, high-performance applications — web, mobile, and APIs.
+                    We architect and build scalable, high-performance applications, web, mobile, and APIs.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {['React', 'Node.js', 'TypeScript', 'Python'].map(t => (
@@ -289,7 +289,7 @@ export default function Home() {
             </GlassCard>
 
             {/* Large bottom-right */}
-            <motion.div 
+            <motion.div
               className="col-span-2 row-span-1 bg-[#058789] text-white flex overflow-hidden p-0 rounded-[20px] card-shadow cursor-default"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -438,9 +438,9 @@ export default function Home() {
                   "--mobile-z": i + 10,
                 } as React.CSSProperties}
               >
-                <Reveal 
-                  delay={i * 0.1} 
-                  direction="up" 
+                <Reveal
+                  delay={i * 0.1}
+                  direction="up"
                   className="w-full h-full"
                 >
                   <div className="bg-white border border-black/5 card-shadow rounded-[24px] p-8 flex flex-col gap-6 h-full hover:card-shadow-lg transition-shadow overflow-hidden relative">

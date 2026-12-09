@@ -22,7 +22,7 @@ const faqs = [
   { q: 'How long does a typical project take?', a: 'Project timelines vary based on scope. An MVP typically takes 6–10 weeks, while a full-scale product can take 3–6 months. We always provide a detailed timeline during discovery.' },
   { q: 'What is your engagement model?', a: 'We work on a fixed-scope or time-and-materials basis depending on the project. We also offer ongoing retainer arrangements for long-term product development.' },
   { q: 'Do you work with startups?', a: 'Absolutely. We love working with early-stage startups and have helped many founders turn an idea into a funded, production-ready product.' },
-  { q: 'What happens after launch?', a: 'We offer post-launch support and maintenance packages. We see ourselves as a long-term partner, not just a vendor — we\'re invested in your success.' },
+  { q: 'What happens after launch?', a: 'We offer post-launch support and maintenance packages. We see ourselves as a long-term partner, not just a vendor, we\'re invested in your success.' },
   { q: 'Can you work with our in-house team?', a: 'Yes. We frequently embed within client engineering teams, acting as an extension of your workforce for design, development, or strategy.' },
 ]
 
@@ -90,7 +90,7 @@ function ContactForm() {
     e.preventDefault()
     setLoading(true)
     setErrorMsg('')
-    
+
     try {
       const response = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
         method: 'POST',
@@ -166,7 +166,7 @@ function ContactForm() {
           {errorMsg}
         </div>
       )}
-      
+
       <div className="grid sm:grid-cols-2 gap-5">
         <div className="flex flex-col gap-2">
           <label htmlFor="name" className="text-xs font-body font-semibold uppercase tracking-wider text-neutral-500 ml-1">Name</label>
@@ -211,7 +211,7 @@ function ContactForm() {
           </select>
           <div className="absolute right-5 top-1/2 -translate-y-1/2 pointer-events-none opacity-50">
             <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
         </div>
@@ -247,7 +247,7 @@ function ContactForm() {
 export default function Contact() {
   return (
     <div className="bg-[#F3F4F6] min-h-screen">
-      <SEO 
+      <SEO
         title="Contact Us | Waltik Labs"
         description="Get in touch with Waltik Labs to discuss your next digital product, app, or AI project."
         canonicalUrl="https://waltiklabs.com/contact"

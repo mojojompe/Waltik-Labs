@@ -71,7 +71,7 @@ const team: TeamMember[] = [
         <p>
           As a technology innovator and founder, Emmanuel is dedicated to building software products that simplify processes, improve decision-making, and create value for individuals, organizations, and communities. His work combines technical excellence with a strong understanding of user needs, enabling him to develop solutions that are both practical and impactful.
         </p>
-        
+
         <h4 className="font-heading font-semibold text-black mt-6 mb-2">Technical Expertise</h4>
         <ul className="list-disc list-inside space-y-1 ml-2">
           <li>Full-Stack Software Development</li>
@@ -185,7 +185,7 @@ export default function About() {
 
   return (
     <div className="bg-[#F3F4F6] min-h-screen">
-      <SEO 
+      <SEO
         title="About Us | Waltik Labs"
         description="Learn about Waltik Labs, our mission, vision, and the team behind our world-class digital products."
         canonicalUrl="https://waltiklabs.com/about"
@@ -222,19 +222,19 @@ export default function About() {
           <Reveal direction="up">
             <div className="bg-black card-shadow-2xl rounded-[40px] p-8 sm:p-14 lg:p-20 flex flex-col min-h-[460px] relative overflow-hidden group">
               {/* Background glows */}
-              <div 
-                className={`absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2 transition-colors duration-700 ${activeTab === 'mission' ? 'bg-[#058789]/30' : 'bg-white/10'}`} 
+              <div
+                className={`absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2 transition-colors duration-700 ${activeTab === 'mission' ? 'bg-[#058789]/30' : 'bg-white/10'}`}
               />
-              
+
               {/* White Grid */}
-              <div 
-                className="absolute inset-0 pointer-events-none" 
+              <div
+                className="absolute inset-0 pointer-events-none"
                 style={{
                   backgroundImage: 'linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)',
                   backgroundSize: '40px 40px'
                 }}
               />
-              
+
               {/* Controls */}
               <div className="relative z-20 flex items-center gap-2 bg-white/10 backdrop-blur-md p-1.5 rounded-full w-fit mb-12 border border-white/10">
                 <button
@@ -322,11 +322,11 @@ export default function About() {
                     "--mobile-z": i + 10,
                   } as React.CSSProperties}
                 >
-                  <Reveal 
-                    delay={i * 0.05} 
+                  <Reveal
+                    delay={i * 0.05}
                     className={`${spanClass} w-full h-full cursor-pointer`}
                   >
-                    <div 
+                    <div
                       onClick={() => setSelectedMember(member)}
                       className="relative bg-black rounded-[32px] overflow-hidden group h-full card-shadow w-full"
                     >
@@ -334,7 +334,7 @@ export default function About() {
                       <div className="absolute inset-0 zoom-image-wrap">
                         <img src={member.image} alt={member.name} className="w-full h-full object-cover opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
                       </div>
-                      
+
                       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500" />
 
                       <div className="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-[0.22,1,0.36,1]">
@@ -347,7 +347,7 @@ export default function About() {
                             </p>
                           </div>
                         </div>
-                        
+
                         <div className="flex items-center gap-3 mt-0 group-hover:mt-5 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-200">
                           {member.social.linkedin && (
                             <a href={member.social.linkedin} className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white hover:bg-[#058789] hover:scale-110 transition-all" aria-label="LinkedIn">
@@ -376,7 +376,7 @@ export default function About() {
       </section>
 
 
-      {/* Core Values — Bento grid */}
+      {/* Core Values, Bento grid */}
       <section className="bg-white border-t border-black/5 py-24 relative">
         <div className="absolute inset-0 noise" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
@@ -418,8 +418,8 @@ export default function About() {
                   "--mobile-z": i + 10,
                 } as React.CSSProperties}
               >
-                <GlassCard 
-                  delay={i * 0.06} 
+                <GlassCard
+                  delay={i * 0.06}
                   className="flex flex-col gap-4 p-6 bg-white border border-black/5 overflow-hidden relative w-full h-full"
                 >
                   <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-black/5 to-transparent pointer-events-none z-50 opacity-40 md:hidden" />
@@ -452,7 +452,7 @@ export default function About() {
           {/* Desktop Layout */}
           <div className="hidden md:grid grid-cols-3 gap-6">
             {standards.map((std, i) => (
-              <GlassCard 
+              <GlassCard
                 key={std.title}
                 delay={i * 0.1}
                 className="bg-white border border-black/5 p-10 card-shadow flex flex-col justify-between relative overflow-hidden group min-h-[420px]"
@@ -462,14 +462,14 @@ export default function About() {
                 <div className="absolute -bottom-8 -right-4 text-[12rem] font-heading font-black text-black/[0.03] group-hover:scale-110 group-hover:-translate-y-4 transition-transform duration-700 pointer-events-none select-none">
                   0{i + 1}
                 </div>
-                
+
                 {/* Gradient Blob */}
                 <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${std.color} rounded-full blur-[80px] -translate-y-1/2 translate-x-1/3 group-hover:scale-150 group-hover:opacity-100 opacity-60 transition-all duration-700`} />
 
                 <div className="w-16 h-16 flex items-center justify-center shrink-0 relative z-10">
                   <std.icon size={28} weight="duotone" className="text-[#058789]" />
                 </div>
-                
+
                 <div className="relative z-10 mt-auto pt-16">
                   <h3 className="font-heading font-bold text-3xl text-black mb-4 group-hover:text-[#058789] transition-colors">{std.title}</h3>
                   <p className="text-neutral-500 font-body text-base leading-relaxed">{std.description}</p>
@@ -482,13 +482,13 @@ export default function About() {
           <div className="md:hidden overflow-hidden -mx-4 sm:-mx-6 mt-8 pb-12">
             <DOMCircularGallery bendStrength={60} rotationStrength={10}>
               {standards.map((std, i) => (
-                <GlassCard 
+                <GlassCard
                   key={std.title}
-                  delay={i * 0.06} 
+                  delay={i * 0.06}
                   className="flex flex-col gap-5 p-8 bg-white border border-black/5 overflow-hidden relative w-[280px] min-h-[300px] card-shadow mx-2"
                 >
                   <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-black/5 to-transparent pointer-events-none z-50 opacity-40" />
-                  
+
                   {/* Number */}
                   <div className="absolute -bottom-4 -right-4 text-[8rem] font-heading font-black text-black/[0.03] pointer-events-none select-none leading-none">
                     0{i + 1}
@@ -497,7 +497,7 @@ export default function About() {
                   <div className="w-12 h-12 flex items-center justify-center relative z-10 shrink-0">
                     <std.icon size={24} weight="duotone" className="text-[#058789]" />
                   </div>
-                  
+
                   <div className="relative z-10 mt-auto">
                     <h3 className="font-heading font-bold text-2xl text-black mb-3">{std.title}</h3>
                     <p className="text-sm text-neutral-500 font-body leading-relaxed">{std.description}</p>
@@ -518,7 +518,7 @@ export default function About() {
               Want to Work<br /> With Us?
             </h2>
             <p className="text-neutral-500 font-body text-lg mb-12 max-w-md mx-auto">
-              Whether as a client, partner, or future team member — we'd love to talk.
+              Whether as a client, partner, or future team member, we'd love to talk.
             </p>
             <Link
               to="/contact"
@@ -548,7 +548,7 @@ export default function About() {
               onClick={() => setSelectedMember(null)}
               className="absolute inset-0 bg-black/60 backdrop-blur-sm cursor-pointer"
             />
-            
+
             {/* Modal Content */}
             <motion.div
               initial={{ opacity: 0, y: 40, scale: 0.95 }}
@@ -565,7 +565,7 @@ export default function About() {
                   className="absolute top-4 right-4 w-10 h-10 bg-black/20 hover:bg-black/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-colors sm:hidden"
                 >
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </button>
               </div>
@@ -577,14 +577,14 @@ export default function About() {
                   className="absolute top-6 right-6 w-10 h-10 bg-neutral-100 hover:bg-neutral-200 rounded-full hidden sm:flex items-center justify-center text-black transition-colors"
                 >
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </button>
 
                 <p className="text-xs font-body font-bold text-[#058789] uppercase tracking-widest mb-2">{selectedMember.role}</p>
                 <h3 className="font-heading font-bold text-3xl text-black mb-1">{selectedMember.name}</h3>
                 <p className="text-sm text-neutral-500 font-body mb-6">{selectedMember.description}</p>
-                
+
                 <h4 className="font-heading font-semibold text-lg text-black mb-3">Biography</h4>
                 <div className="text-neutral-600 font-body text-[15px] sm:text-base leading-relaxed mb-8 space-y-4">
                   {selectedMember.biography}

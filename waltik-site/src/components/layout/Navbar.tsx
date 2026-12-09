@@ -8,7 +8,7 @@ import { cn } from '../../lib/utils'
 import CardNav from './CardNav'
 
 const navLinks = [
-  { 
+  {
     label: 'Home', href: '/', icon: House,
     subItems: [
       { label: 'Features', href: '/#features' },
@@ -16,7 +16,7 @@ const navLinks = [
       { label: 'Testimonials', href: '/#testimonials' },
     ]
   },
-  { 
+  {
     label: 'Services', href: '/services', icon: Wrench,
     subItems: [
       { label: 'Software Engineering', href: '/services#software' },
@@ -25,7 +25,7 @@ const navLinks = [
       { label: 'Cloud Infrastructure', href: '/services#cloud' },
     ]
   },
-  { 
+  {
     label: 'Work', href: '/work', icon: FolderOpen,
     subItems: [
       { label: 'iléSure', href: '/work' },
@@ -34,7 +34,7 @@ const navLinks = [
       { label: 'MediCare', href: '/work' },
     ]
   },
-  { 
+  {
     label: 'About', href: '/about', icon: UsersThree,
     subItems: [
       { label: 'Our Mission', href: '/about#mission' },
@@ -42,14 +42,14 @@ const navLinks = [
       { label: 'Careers', href: '/about#careers' },
     ]
   },
-  { 
+  {
     label: 'Contact', href: '/contact', icon: ChatCircle,
     subItems: [
       { label: 'Start a Project', href: '/contact#form' },
       { label: 'Office Locations', href: '/contact#offices' },
     ]
   },
-  { 
+  {
     label: 'Investors', href: '/investors', icon: TrendUp,
     subItems: [
       { label: 'The Opportunity', href: '/investors#opportunity' },
@@ -123,8 +123,8 @@ export default function Navbar({ inside = false }: NavbarProps) {
       {navLinks.map(link => {
         const isActive = pathname === link.href
         return (
-          <div 
-            key={link.href} 
+          <div
+            key={link.href}
             className="relative"
             onMouseEnter={() => setHoveredNav(link.label)}
             onMouseLeave={() => setHoveredNav(null)}
@@ -162,8 +162,8 @@ export default function Navbar({ inside = false }: NavbarProps) {
                     {link.subItems.map((sub, i) => {
                       const isHovered = hoveredSub === sub.label
                       return (
-                        <Link 
-                          key={i} 
+                        <Link
+                          key={i}
                           to={sub.href}
                           onMouseEnter={() => setHoveredSub(sub.label)}
                           onMouseLeave={() => setHoveredSub(null)}
@@ -190,7 +190,7 @@ export default function Navbar({ inside = false }: NavbarProps) {
     </nav>
   )
 
-  /* ── Desktop Nav — pill design (LINKS ONLY, GLOBALLY STICKY) ── */
+  /* ── Desktop Nav, pill design (LINKS ONLY, GLOBALLY STICKY) ── */
   const DesktopNav = (
     <motion.header
       className="hidden md:block fixed top-6 left-1/2 -translate-x-1/2 z-50 transition-all duration-300"

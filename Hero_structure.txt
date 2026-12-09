@@ -1,4 +1,4 @@
-WALTIK LABS — COMPLETE WEBSITE DESIGN & ARCHITECTURE PROMPT
+WALTIK LABS, COMPLETE WEBSITE DESIGN & ARCHITECTURE PROMPT
 
 Design and develop a world-class, award-winning corporate website for Waltik Labs, a modern technology company focused on Software Engineering, Artificial Intelligence, Cloud Solutions, Product Design, and Digital Innovation.
 
@@ -222,7 +222,7 @@ Very subtle and premium.
 The typography itself becomes the hero artwork.
 
 =========================================
-PAGE 1 — HOME
+PAGE 1, HOME
 =============
 
 Hero Word:
@@ -264,7 +264,7 @@ Additional Sections:
 6. Footer
 
 =========================================
-PAGE 2 — SERVICES
+PAGE 2, SERVICES
 =================
 
 Hero Word:
@@ -293,7 +293,7 @@ Sections:
 4. Bottom CTA
 
 =========================================
-PAGE 3 — WORK
+PAGE 3, WORK
 =============
 
 Hero Word:
@@ -322,7 +322,7 @@ Sections:
 4. Bottom CTA
 
 =========================================
-PAGE 4 — ABOUT
+PAGE 4, ABOUT
 ==============
 
 Hero Word:
@@ -352,7 +352,7 @@ Sections:
 5. Bottom CTA
 
 =========================================
-PAGE 5 — CONTACT
+PAGE 5, CONTACT
 ================
 
 Hero Word:

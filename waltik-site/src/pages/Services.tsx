@@ -23,7 +23,7 @@ const services = [
     icon: Code,
     title: 'Software Engineering',
     description:
-      'We build robust, scalable, and maintainable software. Whether it\'s a web app, mobile product, or a complex backend system — we architect solutions that grow with your business.',
+      'We build robust, scalable, and maintainable software. Whether it\'s a web app, mobile product, or a complex backend system, we architect solutions that grow with your business.',
     features: ['Custom web & mobile apps', 'API design & integration', 'Performance optimization', 'Code audits & legacy modernization'],
     tags: ['React', 'Next.js', 'Node.js', 'TypeScript', 'Python', 'PostgreSQL'],
   },
@@ -31,7 +31,7 @@ const services = [
     icon: PaintBrush,
     title: 'UI/UX Design',
     description:
-      'Great products start with great design. We craft user experiences that are intuitive, beautiful, and grounded in real user research — from wireframes to pixel-perfect UI.',
+      'Great products start with great design. We craft user experiences that are intuitive, beautiful, and grounded in real user research, from wireframes to pixel-perfect UI.',
     features: ['User research & journey mapping', 'Wireframing & prototyping', 'Design system creation', 'Accessibility-first UI'],
     tags: ['Figma', 'FigJam', 'Design Systems', 'Prototyping', 'UX Research'],
   },
@@ -47,7 +47,7 @@ const services = [
     icon: Robot,
     title: 'AI & Machine Learning',
     description:
-      'We integrate cutting-edge AI into your products — from LLM-powered features and intelligent automation, to custom ML models built for your specific domain.',
+      'We integrate cutting-edge AI into your products, from LLM-powered features and intelligent automation, to custom ML models built for your specific domain.',
     features: ['LLM integration & RAG systems', 'Custom ML model training', 'AI product strategy', 'Intelligent automation'],
     tags: ['OpenAI', 'LangChain', 'Python', 'TensorFlow', 'Computer Vision'],
   },
@@ -57,7 +57,7 @@ const process = [
   { step: '01', icon: ChartBar, title: 'Discovery', description: 'We deep-dive into your business goals, users, and technical constraints.' },
   { step: '02', icon: PaintBrush, title: 'Design', description: 'We prototype and validate the experience before a single line of code is written.' },
   { step: '03', icon: Code, title: 'Development', description: 'We build iteratively with continuous feedback loops and transparent communication.' },
-  { step: '04', icon: Package, title: 'Deployment', description: 'We launch, monitor, and optimise post-go-live — we\'re in it for the long run.' },
+  { step: '04', icon: Package, title: 'Deployment', description: 'We launch, monitor, and optimise post-go-live, we\'re in it for the long run.' },
 ]
 
 const techStack = [
@@ -121,7 +121,7 @@ function ServiceRow({ service, idx }: { service: typeof services[0]; idx: number
 export default function Services() {
   return (
     <div className="bg-[#F3F4F6] min-h-screen">
-      <SEO 
+      <SEO
         title="Our Services | Waltik Labs"
         description="Explore our expertise in Software Engineering, UI/UX Design, Cloud & DevOps, and AI & Machine Learning."
         canonicalUrl="https://waltiklabs.com/services"
@@ -211,7 +211,7 @@ export default function Services() {
             <Reveal key={p.step} delay={i * 0.1} direction="up">
               <div className="relative z-10 flex flex-col items-center text-center gap-4">
                 <div className="w-11 h-11 flex items-center justify-center">
-                  <span className="font-heading font-bold text-black text-xl">0{i+1}</span>
+                  <span className="font-heading font-bold text-black text-xl">0{i + 1}</span>
                 </div>
                 <span className="text-xs font-body font-medium text-neutral-400 uppercase tracking-widest">{p.step}</span>
                 <h4 className="font-heading font-bold text-lg text-black">{p.title}</h4>
@@ -233,7 +233,7 @@ export default function Services() {
                 "--mobile-z": i + 10,
               } as React.CSSProperties}
             >
-              <Reveal 
+              <Reveal
                 delay={i * 0.08}
                 className="w-full h-full"
               >

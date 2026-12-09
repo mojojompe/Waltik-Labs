@@ -16,7 +16,7 @@ const heroFeatureCards = [
   { icon: Robot, title: 'AI Products', subtitle: 'Intelligent systems' },
 ]
 
-const categories = ['All', 'Web', 'Mobile', 'AI', 'Design']
+const categories = ['All', 'Web', 'Mobile', 'Ai', 'Design', 'Automations', 'Dashboards', 'System & Infra']
 
 export interface ProjectType {
   title: string;
@@ -32,6 +32,18 @@ export interface ProjectType {
 }
 
 const projects: ProjectType[] = [
+  {
+    title: 'KLASS',
+    category: 'Web',
+    tags: ['Students', 'Classroom', 'Screenshare'],
+    description: "Video conferencing for students. Live online classes for large cohorts, with automatic attendance.",
+    metrics: [{ label: 'Classroom', value: 'Online' }, { label: 'Video Conferencing', value: 'Secure  ' }],
+    color: '#000000',
+    accent: '#ffffff',
+    span: 'sm:col-span-2',
+    image: '/Projects/Klass.png',
+    link: 'https://getklass.vercel.app/'
+  },
   {
     title: 'ELAY Beauty',
     category: 'Web',
@@ -107,11 +119,11 @@ const projects: ProjectType[] = [
   {
     title: 'LCU Siwes Tracker',
     category: 'Web',
-    tags: ['Student Tool', 'Tracker'],
+    tags: ['Ai Assistant','Student Tracker'],
     description: 'Siwes Tracker is a simple tool designed to help students track and document their daily SIWES activities in a structured and organized way.',
     metrics: [{ label: 'Students', value: '800+' }, { label: 'Entries', value: '10K+' }],
-    color: '#1C1917',
-    accent: '#FBBF24',
+    color: '#4c4c4cff',
+    accent: '#4A8CC0',
     span: '',
     image: '/Projects/siwes tracker.png',
     link: 'https://lcu-siwes-tracker.vercel.app'
@@ -119,11 +131,11 @@ const projects: ProjectType[] = [
   {
     title: 'ReportAm',
     category: 'Web',
-    tags: ['Community', 'Tracking'],
+    tags: ['Community', 'Tracking', 'Reporting'],
     description: 'A web app where residents report community problems with a photo and location, making issues visible, reportable, and trackable.',
     metrics: [{ label: 'Reports', value: '500+' }, { label: 'Resolved', value: '120+' }],
     color: '#0A0A0A',
-    accent: '#F87171',
+    accent: '#069232ff',
     span: 'sm:col-span-2',
     image: '/Projects/ReportAm.png',
     link: 'https://reportam.vercel.app'
@@ -155,14 +167,14 @@ const projects: ProjectType[] = [
   {
     title: 'LCU Bridges Journal',
     category: 'Web',
-    tags: ['Journal', 'Faculty'],
+    tags: ['Academic Journal', 'Faculty'],
     description: 'The Website for the Faculty of Natural and Applied Sciences, Lead City University Bridges Journal.',
     metrics: [{ label: 'Publications', value: '200+' }, { label: 'Authors', value: '150+' }],
-    color: '#052e16',
-    accent: '#A78BFA',
+    color: '#3b3b3bff',
+    accent: '#4A8CC0',
     span: 'sm:col-span-2',
-    image: '',
-    link: ''
+    image: '/Projects/Bridges.png',
+    link: 'bijst.lcu.edu.ng'
   }
 ]
 
@@ -197,7 +209,7 @@ export default function Work() {
 
   return (
     <div className="bg-[#F3F4F6] min-h-screen">
-      <SEO 
+      <SEO
         title="Our Work | Waltik Labs"
         description="Explore our portfolio of cutting-edge web platforms, mobile apps, and AI products."
         canonicalUrl="https://waltiklabs.com/work"
@@ -215,7 +227,7 @@ export default function Work() {
         subtext="A collection of products, platforms, and digital experiences we have built."
         featureCards={heroFeatureCards}
         floatingCardTitle="View Case Studies"
-        floatingCardCopy="Explore the detail behind the work — problems solved, results delivered."
+        floatingCardCopy="Explore the detail behind the work, problems solved, results delivered."
         floatingCardCta="See Case Studies"
         floatingCardHref="#case-studies"
       />
@@ -235,11 +247,10 @@ export default function Work() {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-4 py-2 rounded-xl text-sm font-body font-medium transition-all duration-200 ${
-                activeCategory === cat
+              className={`px-4 py-2 rounded-xl text-sm font-body font-medium transition-all duration-200 ${activeCategory === cat
                   ? 'bg-black text-white'
                   : 'bg-white text-neutral-500 border border-black/8 hover:bg-black/5 hover:text-black'
-              }`}
+                }`}
             >
               {cat}
             </button>
@@ -272,35 +283,35 @@ export default function Work() {
                 >
                   <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-black/20 to-transparent pointer-events-none z-50 opacity-100 sm:hidden" />
                   <div className="p-7 flex flex-col justify-between h-full min-h-[240px] relative z-10">
-                  {/* Top */}
-                  <div className="flex items-center justify-between">
-                    <div className="flex flex-wrap gap-1.5">
-                      {p.tags.map(t => (
-                        <span key={t} className="text-xs font-body px-2.5 py-1 rounded-full bg-white/10 text-white/60">{t}</span>
-                      ))}
+                    {/* Top */}
+                    <div className="flex items-center justify-between">
+                      <div className="flex flex-wrap gap-1.5">
+                        {p.tags.map(t => (
+                          <span key={t} className="text-xs font-body px-2.5 py-1 rounded-full bg-white/10 text-white/60">{t}</span>
+                        ))}
+                      </div>
+                      <ArrowUpRight size={16} className="text-white/20 group-hover:text-white/60 transition-colors" />
                     </div>
-                    <ArrowUpRight size={16} className="text-white/20 group-hover:text-white/60 transition-colors" />
-                  </div>
 
-                  {/* Bottom */}
-                  <div>
-                    <span style={{ color: p.accent }} className="text-xs font-body font-medium uppercase tracking-widest">
-                      {p.category}
-                    </span>
-                    <h3 className="font-heading font-bold text-2xl text-white mt-1 mb-2">{p.title}</h3>
-                    <p className="text-sm text-white/50 font-body leading-relaxed mb-4">{p.description}</p>
-                    {/* Metrics */}
-                    <div className="flex gap-4">
-                      {p.metrics.map(m => (
-                        <div key={m.label}>
-                          <p style={{ color: p.accent }} className="text-base font-display">{m.value}</p>
-                          <p className="text-xs text-white/40 font-body">{m.label}</p>
-                        </div>
-                      ))}
+                    {/* Bottom */}
+                    <div>
+                      <span style={{ color: p.accent }} className="text-xs font-body font-medium uppercase tracking-widest">
+                        {p.category}
+                      </span>
+                      <h3 className="font-heading font-bold text-2xl text-white mt-1 mb-2">{p.title}</h3>
+                      <p className="text-sm text-white/50 font-body leading-relaxed mb-4">{p.description}</p>
+                      {/* Metrics */}
+                      <div className="flex gap-4">
+                        {p.metrics.map(m => (
+                          <div key={m.label}>
+                            <p style={{ color: p.accent }} className="text-base font-display">{m.value}</p>
+                            <p className="text-xs text-white/40 font-body">{m.label}</p>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
-              </motion.div>
+                </motion.div>
               </div>
             ))}
           </AnimatePresence>
@@ -380,7 +391,7 @@ export default function Work() {
               onClick={() => setSelectedProject(null)}
               className="absolute inset-0 bg-black/60 backdrop-blur-sm cursor-pointer"
             />
-            
+
             {/* Modal Content */}
             <motion.div
               initial={{ opacity: 0, y: 40, scale: 0.95 }}
@@ -403,7 +414,7 @@ export default function Work() {
                   className="absolute top-4 right-4 w-10 h-10 bg-black/20 hover:bg-black/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-colors"
                 >
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M13 1L1 13M1 1L13 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </button>
               </div>
@@ -417,11 +428,11 @@ export default function Work() {
                     </span>
                   ))}
                 </div>
-                
+
                 <h3 className="font-heading font-bold text-3xl sm:text-4xl text-black mb-4">
                   {selectedProject.title}
                 </h3>
-                
+
                 <p className="text-neutral-600 font-body text-base leading-relaxed mb-8">
                   {selectedProject.description}
                 </p>
